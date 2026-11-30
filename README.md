@@ -1,6 +1,15 @@
 # CWP
-System zarządzania magazynem części
+# System zarządzania magazynem części
 
+## Autorzy
+- M. Zubkov
+- F. Fraczek
+- 
+
+## Cel projektu
+Przygotowanie systemu zarządzania magazynem części
+
+## Planowane funkcjonalności
 Dla pracownika:
 - dodawanie (in: [nazwa, ilość, gdzie] out: odnowiony magazyn)
 - usuwanie (in: [nazwa, ilość, gdzie] out: odnowiony magazyn)
@@ -11,3 +20,21 @@ Dla administratora:
 - zliczanie artykułów (dostarczone, zakupione, obecny stan) (in: [nazwa, magazyn, lista dostaw, lista zakupów] out: ilość)
 - pilnowanie ilości towarow w magazynie i informowanie o wyczerpaniu (in: [nazwa, lista minimalnych ilości, magazyn] out: lista dostaw)
 - monitorowanie ilości pracownikow (in: [ilość pracowników, lista dostaw, lista zakupów, wydajność pracownika] out: instrukcja - dodać/usunąć pracownika)
+
+
+## Podział na moduły
+
+- obsługa menu/logowanie do systemu
+- konto administratora
+- konto pracownika
+
+- dodawanie
+- usuwanie
+- wyszukiwanie
+- sortowanie
+- zliczanie
+
+## Podział pracy
+
+## Stan projektu
+Rozpoczęty...
