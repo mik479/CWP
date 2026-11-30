@@ -7,7 +7,7 @@
 - F. Dziadosz
 
 ## Cel projektu
-Przygotowanie systemu zarządzania magazynem części
+Przygotowanie systemu zarządzania magazynem części samochodowych
 
 ## Planowane funkcjonalności
 Dla pracownika:
@@ -20,6 +20,16 @@ Dla administratora:
 - zliczanie artykułów (dostarczone, zakupione, obecny stan) (in: [nazwa, magazyn, lista dostaw, lista zakupów] out: ilość)
 - pilnowanie ilości towarow w magazynie i informowanie o wyczerpaniu (in: [nazwa, lista minimalnych ilości, magazyn] out: lista dostaw)
 - monitorowanie ilości pracownikow (in: [ilość pracowników, lista dostaw, lista zakupów, wydajność pracownika] out: instrukcja - dodać/usunąć pracownika)
+
+Struktura magazynu:
+-----| części budowy technicznej
+     |-----|A
+     |-----|B
+     |-----|C
+-----| części obudowy
+     |-----|A
+     |-----|B
+     |-----|C
 
 
 ## Podział na moduły
@@ -35,6 +45,11 @@ Dla administratora:
 - zliczanie
 
 ## Podział pracy
+
+- zliczanie - F. D.
+- dodawanie, usuwanie - F. F.
+- wyszukiwanie, sortowanie - M. Z.
+
 
 ## Stan projektu
 Rozpoczęty...
