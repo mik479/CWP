@@ -4,7 +4,7 @@
 ## Autorzy
 - M. Zubkov
 - F. Fraczek
-- 
+- F. Dziadosz
 
 ## Cel projektu
 Przygotowanie systemu zarządzania magazynem części
