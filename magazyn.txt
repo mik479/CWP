@@ -1,0 +1,50 @@
+akumulator 45Ah;6;C
+akumulator 60Ah;7;C
+amortyzator przedni lewy;10;A
+amortyzator przedni prawy;10;A
+amortyzator tylny lewy;9;A
+amortyzator tylny prawy;8;A
+cewka zaplonowa;8;A
+chladnica;3;C
+czujnik ABS;5;A
+czujnik cisnienia oleju;13;A
+czujnik temperatury cieczy;11;A
+filtr DPF;2;B
+filtr kabinowy;9;B
+filtr oleju;24;B
+filtr paliwa;12;B
+filtr powietrza;18;B
+katalizator;2;C
+klocki hamulcowe przednie;30;A
+klocki hamulcowe tylne;26;A
+kolektor wydechowy;3;C
+lozysko przednie kolowe;16;A
+lozysko tylne kolowe;14;A
+lozysko wysprzelajace;7;A
+maska przednia;2;C
+miska olejowa;3;C
+olej przekladniowy 75W90 1L;15;C
+olej silnikowy 5W30 4L;28;C
+pasek wielorowkowy;19;A
+plyn chlodniczy 1.5L;25;C
+plyn hamulcowy DOT4 0.5L;32;C
+plyn spryskiwaczy 3L;20;C
+pompa paliwa;5;A
+pompa wody;6;A
+przewod hamulcowy;22;A
+reflektor lewy;6;C
+reflektor prawy;6;C
+rolka napinacza;10;A
+rozrzad kompletny;4;A
+spinka hamulcowej pompy;9;A
+swiece zaplonowe;45;A
+tarcza sprzegla;6;A
+tarcze hamulcowe przednie;14;A
+tarcze hamulcowe tylne;11;A
+termostat;12;A
+tloczek hamulcowy;8;A
+tlumik koncowy;5;C
+uszczelka glowicy;4;A
+wentylator chlodnicy;4;C
+wycieraczka 60cm;35;B
+zderzak przedni;2;C
