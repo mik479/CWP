@@ -22,14 +22,9 @@ Dla administratora:
 - monitorowanie ilości pracownikow (in: [ilość pracowników, lista dostaw, lista zakupów, wydajność pracownika] out: instrukcja - dodać/usunąć pracownika)
 
 Struktura magazynu:
------| części budowy technicznej
-     |-----|A
-     |-----|B
-     |-----|C
------| części obudowy
-     |-----|A
-     |-----|B
-     |-----|C
+-----|A
+-----|B
+-----|C
 
 
 ## Podział na moduły
@@ -53,3 +48,4 @@ Struktura magazynu:
 
 ## Stan projektu
 Rozpoczęty...
+
